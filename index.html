@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Refocus Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+    <div id="celebrationLayer" aria-hidden="true"></div>
+
+    <main class="shell">
+      <header class="hero hero-tilt reveal">
+        <p class="eyebrow">Refocus Lab</p>
+        <h1>Small resets. Strong momentum.</h1>
+        <p>
+          You do not need a perfect day. You need one decisive next step. Use this page
+          when your brain feels foggy and work feels heavy.
+        </p>
+        <div class="hero-actions">
+          <button id="ideaBtn" class="btn btn-primary">Give me one focus idea</button>
+          <button id="resetBtn" class="btn btn-ghost">2-minute mental reset</button>
+        </div>
+      </header>
+
+      <section class="panel idea-panel accent-focus reveal" aria-live="polite">
+        <p class="module-tag">Focus Prompt</p>
+        <h2>Focus Prompt</h2>
+        <p id="ideaText">
+          Pick one task that matters most today and spend 10 minutes starting it badly on purpose.
+        </p>
+      </section>
+
+      <section class="panel timer-panel accent-sprint reveal">
+        <p class="module-tag">Sprint Mode</p>
+        <div class="timer-copy">
+          <h2>One Sprint</h2>
+          <p>Run a short focus sprint now. Start with 25:00 or choose your own.</p>
+        </div>
+        <div class="timer-controls">
+          <div id="timerDisplay" class="time">25:00</div>
+          <div class="timer-buttons">
+            <button id="startTimer" class="btn btn-primary">Start</button>
+            <button id="pauseTimer" class="btn btn-ghost">Pause</button>
+            <button id="resetTimer" class="btn btn-ghost">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider reveal" aria-hidden="true"></div>
+
+      <section class="panel reveal celebrate-panel accent-win" aria-live="polite">
+        <p class="module-tag">Celebrate</p>
+        <h3>Task Win</h3>
+        <p class="module-copy">Finished something? Celebrate it, then roll into the next step.</p>
+        <div class="hero-actions">
+          <button id="completedTaskBtn" class="btn btn-primary">I completed a task</button>
+          <button id="clearCompletedBtn" class="btn btn-ghost">Clear count</button>
+        </div>
+        <p id="streakPill" class="streak-pill">Streak: 0 wins</p>
+        <p id="completedStatus" class="module-status">No completed tasks logged yet.</p>
+      </section>
+
+      <section class="grid feature-grid">
+        <article class="panel reveal animal-panel panel-sticker accent-break">
+          <p class="module-tag">Dopamine Break</p>
+          <h3>Cute Animal Break</h3>
+          <p class="module-copy">Quick dopamine boost, then back to your next task.</p>
+          <div class="animal-buttons">
+            <button id="animalRandomBtn" class="btn btn-primary">Surprise me</button>
+            <button id="animalDogBtn" class="btn btn-ghost">Dog</button>
+            <button id="animalCatBtn" class="btn btn-ghost">Cat</button>
+            <button id="animalFoxBtn" class="btn btn-ghost">Fox</button>
+          </div>
+          <p id="animalStatus" class="module-status">Tap a button for a cute photo.</p>
+          <img
+            id="animalImage"
+            class="animal-image"
+            src=""
+            alt="Cute animal"
+            loading="lazy"
+          />
+        </article>
+
+        <article class="panel reveal women-panel panel-arched accent-women" aria-live="polite">
+          <p class="module-tag">Women Leaders</p>
+          <h3>Women Who Built Great Things</h3>
+          <p class="module-copy">Short inspiration from successful women leaders and creators.</p>
+          <blockquote id="womenQuote" class="women-quote"></blockquote>
+          <p id="womenBlurb" class="women-blurb"></p>
+          <button id="womenNextBtn" class="btn btn-primary">Another quote</button>
+        </article>
+      </section>
+
+      <section class="grid tips-grid">
+        <article class="panel reveal tip-card-left accent-tips">
+          <p class="module-tag">Unstick</p>
+          <h3>When You Feel Stuck</h3>
+          <ul>
+            <li>Write the next action in 7 words or fewer.</li>
+            <li>Set a 15-minute timer and race distraction.</li>
+            <li>Close every tab not needed for this one task.</li>
+            <li>Stand up, breathe deeply 5 times, then begin.</li>
+          </ul>
+        </article>
+
+        <article class="panel reveal tip-card-right accent-truths">
+          <p class="module-tag">Core Truths</p>
+          <h3>Motivation Truths</h3>
+          <ul>
+            <li>Action creates motivation more than waiting for it.</li>
+            <li>Progress beats intensity. Keep streaks small and real.</li>
+            <li>Clarity lowers resistance. Define done before you start.</li>
+            <li>Your energy follows your attention. Protect it.</li>
+          </ul>
+        </article>
+      </section>
+
+      <footer class="footer reveal">
+        <p id="quoteText">"Discipline is choosing what you want most over what you want now."</p>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
